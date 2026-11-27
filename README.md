@@ -1,16 +1,24 @@
-## Hi there 👋
+# Divesh Rajbhar
 
-<!--
-**rajbhardivesh/rajbhardivesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Embedded Systems Engineer | IoT & Industrial Automation | Founder, RDH Robotics**
 
-Here are some ideas to get you started:
+I build embedded systems, IoT solutions, automation systems, and hardware-driven products. My work focuses on bridging hardware and software to develop practical, scalable technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Areas of Focus
+- Embedded Systems & Firmware Development
+- Industrial IoT & SCADA
+- Electronics & Hardware Design
+- Automation & Control Systems
+- Cybersecurity & Hardware Tools
+
+### Projects & Work
+Currently developing hardware products, embedded platforms, and IoT solutions through **RDH Robotics**.
+
+[RDH Robotics](https://rdhrobotics.in)
+
+### Technologies
+`C` · `Embedded C` · `ESP32` · `8051` · `RP2040` · `MQTT` · `Linux` · `IoT`
+
+---
+
+*Building systems. Turning ideas into hardware.*
